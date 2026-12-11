@@ -1,5 +1,10 @@
 # GERO — publication catalogue
 
+## New report — 11 December 2026
+
+- [When portfolio size is mistaken for performance: a gs-quant correlation defect](reports/gs-quant-correlation-aum-returns.md) — Xamit Kadirbekov and Daniyal Kadirbekov; draft PR #429, not merged.
+
+
 ## New reports — 8 November 2026
 
 - [Apple MLX can sample tokens with probability zero](reports/mlx-categorical-num-samples-zero-probability.md) — status and verification in the report.

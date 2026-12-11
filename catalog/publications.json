@@ -1,5 +1,46 @@
 [
   {
+    "slug": "gs-quant-correlation-aum-returns.html",
+    "title": "When portfolio size is mistaken for performance: a gs-quant correlation defect",
+    "publication_date": "2026-12-11",
+    "authors": [
+      "Xamit Kadirbekov",
+      "Daniyal Kadirbekov"
+    ],
+    "kind": "numerical_audit",
+    "gero": "https://www.gero.uz/research/articles/gs-quant-correlation-aum-returns.html",
+    "github_catalog": "https://github.com/kadyrbekovhamit-cyber/gero-numerical-observatory/blob/main/catalog/reports/gs-quant-correlation-aum-returns.md",
+    "huggingface": [
+      "https://huggingface.co/datasets/XamitK/gero-research-evidence-2026-09/blob/main/gs-quant-correlation-aum-returns.md"
+    ],
+    "zenodo": [],
+    "linkedin": [
+      "https://www.linkedin.com/feed/update/urn:li:activity:7536890187956531201/"
+    ],
+    "x": [
+      "https://x.com/hamitkadirbekov/status/2131126195697635538"
+    ],
+    "youtube": [],
+    "reddit": [],
+    "archive_url": "https://github.com/kadyrbekovhamit-cyber/gero-numerical-observatory/raw/refs/heads/main/reports/gs-quant-correlation-aum-returns/gs-quant-correlation-aum-returns.zip",
+    "archive_sha256": "22612e57fc33bad5d21c5bd225b6a27b233e4b44d26d143af2c78bb64e267f3f",
+    "ai_assistance_disclosed": true,
+    "upstream": "https://github.com/goldmansachs/gs-quant/pull/429",
+    "upstream_status": "Draft PR #429 open, not merged or released; issue #430. Checked 11 December 2026.",
+    "gero_status": "published",
+    "zenodo_status": "pending",
+    "id": "gs-quant-correlation-aum-returns",
+    "github_catalog_report": "https://github.com/kadyrbekovhamit-cyber/gero-numerical-observatory/blob/main/catalog/reports/gs-quant-correlation-aum-returns.md",
+    "source_document_url": "https://github.com/kadyrbekovhamit-cyber/gero-numerical-observatory/blob/main/catalog/reports/gs-quant-correlation-aum-returns.md",
+    "mirror_sha256": "5da8522f2f3de93b58895868223eaa558e05e75f34236d644612037d1dd5e4b2",
+    "maintainer_pull_requests": [
+      "https://github.com/goldmansachs/gs-quant/pull/429"
+    ],
+    "reproduced_defects": 1,
+    "upstream_acceptance_claimed": false,
+    "publication_status": "Draft PR open; no upstream acceptance claimed"
+  },
+  {
     "id": "mlx-categorical-num-samples-zero-probability",
     "title": "Apple MLX can sample tokens with probability zero",
     "authors": [
