@@ -1,0 +1,113 @@
+[
+  {
+    "date": "20251231",
+    "source": "https://www.sec.gov/Archives/edgar/data/927971/000092797126000035/MajorUS13FBMO20251231.xml",
+    "sha256": "4b7646aa5652402478a7086ebb4026f2d7b5efadc02aa6eebf3b47b7034789f5",
+    "close_cents": 892,
+    "outstanding": 218897440,
+    "rows": [
+      [
+        1915,
+        6710608,
+        6010105803
+      ],
+      [
+        1916,
+        68623,
+        61459631
+      ]
+    ],
+    "microsoft": 6868005430,
+    "amazon": 5045423831,
+    "other_securities": 3088,
+    "higher_filed": 6,
+    "higher_repriced": 440
+  },
+  {
+    "date": "20260331",
+    "source": "https://www.sec.gov/Archives/edgar/data/927971/000092797126000078/MajorUS13FBMO20260331.xml",
+    "sha256": "ebb1f31b1fd860360dc3e24641567c3cb48d36f54d013d5383a8e7b9ce48497f",
+    "close_cents": 452,
+    "outstanding": 219069315,
+    "rows": [
+      [
+        1946,
+        7256011,
+        6774825650
+      ],
+      [
+        1947,
+        597,
+        557410
+      ],
+      [
+        1948,
+        110243,
+        102932190
+      ]
+    ],
+    "microsoft": 5558819067,
+    "amazon": 5131980311,
+    "other_securities": 3135,
+    "higher_filed": 4,
+    "higher_repriced": 592
+  },
+  {
+    "date": "20260630",
+    "source": "https://www.sec.gov/Archives/edgar/data/927971/000092797126000090/MajorUS13FBMO20260630.xml",
+    "sha256": "b1bfa227f1d59e2244c134251f0f9b0124ae701086211a9a528286bfa8e317c6",
+    "close_cents": 410,
+    "outstanding": 219584503,
+    "rows": [
+      [
+        2035,
+        5095136,
+        4770233125
+      ],
+      [
+        2036,
+        1944,
+        1820036
+      ],
+      [
+        2037,
+        143812,
+        134641502
+      ]
+    ],
+    "microsoft": 5454219290,
+    "amazon": 5567226260,
+    "other_securities": 3262,
+    "higher_filed": 8,
+    "higher_repriced": 780
+  },
+  {
+    "date": "20260930",
+    "source": "https://www.sec.gov/Archives/edgar/data/927971/000092797126000111/MajorUS13FBMO20260930.xml",
+    "sha256": "f982c27852f3087cee48e10a00749c59297456aec266790a4774edbe6f06bb49",
+    "close_cents": 392,
+    "outstanding": 219595601,
+    "rows": [
+      [
+        2125,
+        5601338,
+        21576843
+      ],
+      [
+        2126,
+        2698,
+        10393
+      ],
+      [
+        2127,
+        925,
+        3563
+      ]
+    ],
+    "microsoft": 7339857615,
+    "amazon": 6035325369,
+    "other_securities": 3348,
+    "higher_filed": 748,
+    "higher_repriced": 742
+  }
+]
